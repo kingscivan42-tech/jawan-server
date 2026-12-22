@@ -1,0 +1,872 @@
+{
+  "buildings": {
+    "anti_air": {
+      "cost": [
+        {
+          "gold": 450
+        },
+        {
+          "gold": 900
+        },
+        {
+          "gold": 2000
+        }
+      ],
+      "dmg": [
+        30,
+        48,
+        75
+      ],
+      "hp": [
+        300,
+        420,
+        600
+      ],
+      "max_count": [
+        0,
+        1,
+        2
+      ],
+      "range": [
+        10,
+        11,
+        12
+      ],
+      "size": 2,
+      "time": [
+        30,
+        90,
+        200
+      ]
+    },
+    "archer_tower": {
+      "cost": [
+        {
+          "gold": 400
+        },
+        {
+          "gold": 800
+        },
+        {
+          "gold": 1800
+        }
+      ],
+      "dmg": [
+        8,
+        14,
+        24
+      ],
+      "hp": [
+        380,
+        500,
+        720
+      ],
+      "max_count": [
+        1,
+        2,
+        4
+      ],
+      "range": [
+        10,
+        11,
+        12
+      ],
+      "size": 2,
+      "time": [
+        30,
+        90,
+        200
+      ]
+    },
+    "army_camp": {
+      "cost": [
+        {
+          "elixir": 200
+        },
+        {
+          "elixir": 400
+        },
+        {
+          "elixir": 900
+        }
+      ],
+      "housing": [
+        20,
+        25,
+        30
+      ],
+      "hp": [
+        350,
+        500,
+        750
+      ],
+      "max_count": [
+        1,
+        2,
+        3
+      ],
+      "size": 4,
+      "time": [
+        20,
+        60,
+        150
+      ]
+    },
+    "barracks": {
+      "cost": [
+        {
+          "elixir": 150
+        },
+        {
+          "elixir": 300
+        },
+        {
+          "elixir": 650
+        }
+      ],
+      "hp": [
+        400,
+        550,
+        800
+      ],
+      "max_count": [
+        1,
+        2,
+        2
+      ],
+      "size": 3,
+      "time": [
+        15,
+        45,
+        120
+      ]
+    },
+    "bomb_trap": {
+      "cost": [
+        {
+          "gold": 100
+        },
+        {
+          "gold": 200
+        },
+        {
+          "gold": 400
+        }
+      ],
+      "dmg": [
+        120,
+        200,
+        320
+      ],
+      "hp": [
+        50,
+        50,
+        50
+      ],
+      "max_count": [
+        2,
+        4,
+        6
+      ],
+      "range": [
+        1.3,
+        1.4,
+        1.5
+      ],
+      "size": 1,
+      "time": [
+        5,
+        10,
+        20
+      ]
+    },
+    "cannon": {
+      "cost": [
+        {
+          "gold": 250
+        },
+        {
+          "gold": 500
+        },
+        {
+          "gold": 1200
+        }
+      ],
+      "dmg": [
+        10,
+        18,
+        30
+      ],
+      "hp": [
+        320,
+        450,
+        650
+      ],
+      "max_count": [
+        2,
+        3,
+        5
+      ],
+      "range": [
+        8,
+        9,
+        10
+      ],
+      "size": 2,
+      "time": [
+        20,
+        60,
+        150
+      ]
+    },
+    "castle": {
+      "base_cap": [
+        2000,
+        5000,
+        12000
+      ],
+      "cost": [
+        {
+
+        },
+        {
+          "gold": 500
+        },
+        {
+          "gold": 3000
+        }
+      ],
+      "dark_cap": [
+        1000,
+        3000,
+        6000
+      ],
+      "hp": [
+        1000,
+        2000,
+        3500
+      ],
+      "max_count": [
+        1,
+        1,
+        1
+      ],
+      "size": 6,
+      "time": [
+        0,
+        30,
+        120
+      ]
+    },
+    "elixir_collector": {
+      "cap": [
+        500,
+        1000,
+        2000
+      ],
+      "cost": [
+        {
+          "gold": 150
+        },
+        {
+          "gold": 300
+        },
+        {
+          "gold": 700
+        }
+      ],
+      "hp": [
+        400,
+        520,
+        700
+      ],
+      "max_count": [
+        2,
+        3,
+        4
+      ],
+      "produces": "elixir",
+      "rate": [
+        900,
+        1800,
+        3600
+      ],
+      "size": 3,
+      "time": [
+        10,
+        30,
+        90
+      ]
+    },
+    "elixir_storage": {
+      "cap": [
+        1500,
+        3000,
+        6000
+      ],
+      "cost": [
+        {
+          "gold": 300
+        },
+        {
+          "gold": 600
+        },
+        {
+          "gold": 1500
+        }
+      ],
+      "hp": [
+        500,
+        700,
+        1000
+      ],
+      "max_count": [
+        1,
+        2,
+        2
+      ],
+      "size": 3,
+      "stores": "elixir",
+      "time": [
+        15,
+        45,
+        120
+      ]
+    },
+    "gold_mine": {
+      "cap": [
+        500,
+        1000,
+        2000
+      ],
+      "cost": [
+        {
+          "elixir": 150
+        },
+        {
+          "elixir": 300
+        },
+        {
+          "elixir": 700
+        }
+      ],
+      "hp": [
+        400,
+        520,
+        700
+      ],
+      "max_count": [
+        2,
+        3,
+        4
+      ],
+      "produces": "gold",
+      "rate": [
+        900,
+        1800,
+        3600
+      ],
+      "size": 3,
+      "time": [
+        10,
+        30,
+        90
+      ]
+    },
+    "gold_storage": {
+      "cap": [
+        1500,
+        3000,
+        6000
+      ],
+      "cost": [
+        {
+          "elixir": 300
+        },
+        {
+          "elixir": 600
+        },
+        {
+          "elixir": 1500
+        }
+      ],
+      "hp": [
+        500,
+        700,
+        1000
+      ],
+      "max_count": [
+        1,
+        2,
+        2
+      ],
+      "size": 3,
+      "stores": "gold",
+      "time": [
+        15,
+        45,
+        120
+      ]
+    },
+    "hero_hall": {
+      "cost": [
+        {
+          "gold": 400
+        },
+        {
+          "gold": 1200
+        },
+        {
+          "gold": 3000
+        }
+      ],
+      "hp": [
+        500,
+        700,
+        1000
+      ],
+      "max_count": [
+        1,
+        1,
+        1
+      ],
+      "size": 3,
+      "time": [
+        25,
+        80,
+        180
+      ]
+    },
+    "magic_tower": {
+      "cost": [
+        {
+          "gold": 600
+        },
+        {
+          "gold": 1200
+        },
+        {
+          "gold": 2500
+        }
+      ],
+      "dmg": [
+        22,
+        36,
+        55
+      ],
+      "hp": [
+        350,
+        480,
+        700
+      ],
+      "max_count": [
+        0,
+        1,
+        2
+      ],
+      "range": [
+        9,
+        10,
+        11
+      ],
+      "size": 2,
+      "time": [
+        30,
+        90,
+        200
+      ]
+    },
+    "mortar": {
+      "cost": [
+        {
+          "gold": 500
+        },
+        {
+          "gold": 1000
+        },
+        {
+          "gold": 2200
+        }
+      ],
+      "dmg": [
+        20,
+        32,
+        50
+      ],
+      "hp": [
+        400,
+        550,
+        800
+      ],
+      "max_count": [
+        0,
+        1,
+        2
+      ],
+      "range": [
+        12,
+        13,
+        14
+      ],
+      "size": 3,
+      "time": [
+        30,
+        90,
+        200
+      ]
+    },
+    "sniper_tower": {
+      "cost": [
+        {
+          "gold": 700
+        },
+        {
+          "gold": 1400
+        },
+        {
+          "gold": 2800
+        }
+      ],
+      "dmg": [
+        60,
+        95,
+        150
+      ],
+      "hp": [
+        320,
+        440,
+        650
+      ],
+      "max_count": [
+        0,
+        0,
+        2
+      ],
+      "range": [
+        15,
+        16,
+        17
+      ],
+      "size": 2,
+      "time": [
+        40,
+        100,
+        220
+      ]
+    },
+    "spell_factory": {
+      "cost": [
+        {
+          "elixir": 250
+        },
+        {
+          "elixir": 500
+        },
+        {
+          "elixir": 1100
+        }
+      ],
+      "hp": [
+        350,
+        500,
+        700
+      ],
+      "max_count": [
+        1,
+        1,
+        1
+      ],
+      "size": 3,
+      "spell_cap": [
+        4,
+        6,
+        8
+      ],
+      "time": [
+        20,
+        60,
+        150
+      ]
+    },
+    "wall": {
+      "cost": [
+        {
+          "gold": 50
+        },
+        {
+          "gold": 100
+        },
+        {
+          "gold": 250
+        }
+      ],
+      "hp": [
+        300,
+        500,
+        900
+      ],
+      "max_count": [
+        25,
+        50,
+        100
+      ],
+      "size": 1,
+      "time": [
+        3,
+        6,
+        12
+      ]
+    }
+  },
+  "hero_max_level": 3,
+  "heroes": {
+    "dragon": {
+      "ability": "breath",
+      "air": true,
+      "cd": 1.5,
+      "color": [
+        0.8,
+        0.15,
+        0.1
+      ],
+      "dmg": 80,
+      "hire": 800,
+      "hp": 1200,
+      "pref": "any",
+      "range": 3,
+      "req": 3,
+      "scale": 2,
+      "speed": 3,
+      "splash": 1.2
+    },
+    "grand_wizard": {
+      "ability": "firestorm",
+      "air": false,
+      "cd": 1.3,
+      "color": [
+        0.55,
+        0.25,
+        0.8
+      ],
+      "dmg": 70,
+      "hire": 400,
+      "hp": 500,
+      "pref": "any",
+      "range": 5,
+      "req": 2,
+      "scale": 1.5,
+      "speed": 2.4,
+      "splash": 1.5
+    },
+    "king": {
+      "ability": "quake",
+      "air": false,
+      "cd": 1.2,
+      "color": [
+        0.9,
+        0.75,
+        0.2
+      ],
+      "dmg": 45,
+      "hire": 200,
+      "hp": 900,
+      "pref": "any",
+      "range": 0.8,
+      "req": 1,
+      "scale": 1.9,
+      "speed": 2.2,
+      "splash": 0
+    },
+    "queen": {
+      "ability": "cloak",
+      "air": false,
+      "cd": 0.9,
+      "color": [
+        0.3,
+        0.6,
+        0.9
+      ],
+      "dmg": 55,
+      "hire": 250,
+      "hp": 450,
+      "pref": "any",
+      "range": 5.5,
+      "req": 1,
+      "scale": 1.4,
+      "speed": 2.6,
+      "splash": 0
+    },
+    "shadow": {
+      "ability": "dash",
+      "air": false,
+      "cd": 0.8,
+      "color": [
+        0.2,
+        0.15,
+        0.3
+      ],
+      "dmg": 60,
+      "hire": 450,
+      "hp": 750,
+      "pref": "any",
+      "range": 0.7,
+      "req": 2,
+      "scale": 1.6,
+      "speed": 3.6,
+      "splash": 0
+    }
+  },
+  "spells": {
+    "freeze": {
+      "color": [
+        0.4,
+        0.85,
+        1
+      ],
+      "cost": 70,
+      "dur": 4,
+      "radius": 3,
+      "req": 2,
+      "space": 1,
+      "time": 25
+    },
+    "heal": {
+      "color": [
+        0.3,
+        0.9,
+        0.4
+      ],
+      "cost": 80,
+      "dur": 6,
+      "hps": 40,
+      "radius": 3,
+      "req": 1,
+      "space": 2,
+      "time": 30
+    },
+    "lightning": {
+      "color": [
+        0.95,
+        0.9,
+        0.3
+      ],
+      "cost": 60,
+      "dmg": 160,
+      "dur": 0,
+      "radius": 2,
+      "req": 1,
+      "space": 1,
+      "time": 20
+    },
+    "rage": {
+      "color": [
+        0.75,
+        0.3,
+        0.9
+      ],
+      "cost": 90,
+      "dur": 8,
+      "radius": 3,
+      "req": 2,
+      "space": 2,
+      "time": 30
+    }
+  },
+  "troops": {
+    "archer": {
+      "cd": 1,
+      "color": [
+        0.25,
+        0.65,
+        0.3
+      ],
+      "cost": 40,
+      "dmg": 12,
+      "hp": 50,
+      "pref": "any",
+      "range": 5,
+      "req": 1,
+      "scale": 0.9,
+      "space": 1,
+      "speed": 2.8,
+      "splash": 0,
+      "time": 10
+    },
+    "fast": {
+      "cd": 0.7,
+      "color": [
+        0.95,
+        0.8,
+        0.2
+      ],
+      "cost": 30,
+      "dmg": 14,
+      "hp": 60,
+      "pref": "resource",
+      "range": 0.5,
+      "req": 2,
+      "scale": 0.8,
+      "space": 1,
+      "speed": 4.5,
+      "splash": 0,
+      "time": 6
+    },
+    "giant": {
+      "cd": 1.5,
+      "color": [
+        0.9,
+        0.55,
+        0.2
+      ],
+      "cost": 250,
+      "dmg": 30,
+      "hp": 700,
+      "pref": "defense",
+      "range": 0.7,
+      "req": 2,
+      "scale": 1.7,
+      "space": 5,
+      "speed": 1.6,
+      "splash": 0,
+      "time": 40
+    },
+    "warrior": {
+      "cd": 1,
+      "color": [
+        0.8,
+        0.3,
+        0.2
+      ],
+      "cost": 25,
+      "dmg": 18,
+      "hp": 120,
+      "pref": "any",
+      "range": 0.6,
+      "req": 1,
+      "scale": 1,
+      "space": 1,
+      "speed": 2.4,
+      "splash": 0,
+      "time": 8
+    },
+    "wizard": {
+      "cd": 1.4,
+      "color": [
+        0.5,
+        0.25,
+        0.75
+      ],
+      "cost": 120,
+      "dmg": 40,
+      "hp": 70,
+      "pref": "any",
+      "range": 4.5,
+      "req": 3,
+      "scale": 1,
+      "space": 4,
+      "speed": 2.4,
+      "splash": 1.5,
+      "time": 25
+    }
+  }
+}
